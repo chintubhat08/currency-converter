@@ -1,0 +1,36 @@
+{
+  "conversions": [
+    {
+      "id": "dd74",
+      "from": "USD",
+      "to": "INR",
+      "amount": 100,
+      "result": 8785.19,
+      "date": "10/23/2025, 9:50:05 PM"
+    },
+    {
+      "id": "e475",
+      "from": "USD",
+      "to": "INR",
+      "amount": 200,
+      "result": 17570.38,
+      "date": "10/23/2025, 9:50:13 PM"
+    },
+    {
+      "id": "aa5e",
+      "from": "USD",
+      "to": "INR",
+      "amount": 50,
+      "result": 4392.595,
+      "date": "10/23/2025, 9:55:07 PM"
+    },
+    {
+      "id": "3d9a",
+      "from": "USD",
+      "to": "INR",
+      "amount": 120,
+      "result": 10542.228,
+      "date": "10/23/2025, 9:55:14 PM"
+    }
+  ]
+}

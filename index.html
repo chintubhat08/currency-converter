@@ -8,20 +8,40 @@
 </head>
 <body>
   <div class="container">
-    <h1>🌍 Currency Converter</h1>
+    <h1>Currency Converter</h1>
 
     <div class="converter-box">
+      <!-- Amount Input -->
+      <label for="amount">Enter Amount:</label>
       <input type="number" id="amount" placeholder="Enter amount" min="0" />
-      
+
+      <!-- From and To Dropdowns -->
       <div class="dropdowns">
-        <select id="fromCurrency"></select>
+        <div class="select-box">
+          <label for="fromCurrency">From:</label>
+          <select id="fromCurrency"></select>
+        </div>
+
         <span>⇄</span>
-        <select id="toCurrency"></select>
+
+        <div class="select-box">
+          <label for="toCurrency">To:</label>
+          <select id="toCurrency"></select>
+        </div>
       </div>
 
+      <!-- Convert Button -->
       <button id="convertBtn">Convert</button>
 
+      <!-- Result Display -->
       <p id="result"></p>
+
+      <h3>Recent Conversions</h3>
+      <div class="recent-container">
+        <ul id="recentConversions"></ul>
+        <button id="clearHistoryBtn">Clear All</button>
+      </div>
+
     </div>
   </div>
 

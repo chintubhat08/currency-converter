@@ -1,3 +1,4 @@
+/* General styling */
 body {
   background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
   font-family: "Poppins", sans-serif;
@@ -8,24 +9,36 @@ body {
   margin: 0;
 }
 
+/* Main card container */
 .container {
   background: #fff;
   padding: 40px;
   border-radius: 16px;
   box-shadow: 0 8px 25px rgba(0,0,0,0.15);
   text-align: center;
-  width: 350px;
+  width: 360px;
 }
 
 h1 {
-  margin-bottom: 20px;
+  margin-bottom: 25px;
   color: #333;
 }
 
+/* Converter section */
 .converter-box {
   display: flex;
   flex-direction: column;
-  gap: 15px;
+  gap: 16px;
+}
+
+/* Labels and inputs */
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 5px;
+  text-align: left;
 }
 
 input, select, button {
@@ -33,6 +46,7 @@ input, select, button {
   border-radius: 8px;
   border: 1px solid #ccc;
   font-size: 16px;
+  outline: none;
 }
 
 button {
@@ -47,15 +61,95 @@ button:hover {
   background: #5848c2;
 }
 
+/* From/To dropdown layout */
 .dropdowns {
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  align-items: flex-end;
   gap: 8px;
 }
 
+.select-box {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* Result text */
 #result {
   font-weight: bold;
   margin-top: 10px;
   color: #2b2b2b;
+  font-size: 17px;
+}
+/* Fix for long dropdown text */
+select {
+  width: 100%;
+  max-width: 100%;
+  text-overflow: ellipsis;
+}
+
+/* Make converter box wider on large screens */
+.container {
+  width: 380px;          /* old was 350 */
+  max-width: 95%;
+}
+
+/* Responsive adjustment for small screens */
+@media (max-width: 420px) {
+  .container {
+    width: 95%;
+  }
+}
+
+/* 🕒 Recent Conversions Section */
+.recent-container {
+  background: #f7f7f7;
+  border-radius: 10px;
+  padding: 10px;
+  margin-top: 15px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+#recentConversions {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 180px;
+  overflow-y: auto;
+  text-align: left;
+  font-size: 14px;
+}
+
+#recentConversions li {
+  background: #fff;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  padding: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+#recentConversions li span {
+  color: #555;
+  font-size: 12px;
+}
+
+#clearHistoryBtn {
+  width: 100%;
+  padding: 8px;
+  margin-top: 10px;
+  background: #ff5f57;
+  border: none;
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#clearHistoryBtn:hover {
+  background: #e04646;
 }
