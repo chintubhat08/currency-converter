@@ -1,6 +1,6 @@
 /* General styling */
 body {
-  background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+  background: linear-gradient(135deg, #c99bbf 0%, #ACB6E5 100%);
   font-family: "Poppins", sans-serif;
   display: flex;
   justify-content: center;
@@ -50,7 +50,7 @@ input, select, button {
 }
 
 button {
-  background: #6c63ff;
+  background: #227f47;
   color: white;
   border: none;
   cursor: pointer;
@@ -102,7 +102,7 @@ select {
   }
 }
 
-/* 🕒 Recent Conversions Section */
+/* Recent Conversions Section */
 .recent-container {
   background: #f7f7f7;
   border-radius: 10px;
